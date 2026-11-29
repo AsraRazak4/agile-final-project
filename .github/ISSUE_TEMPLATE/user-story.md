@@ -1,23 +1,22 @@
 ---
 name: User Stories
-about: describes the user stories
+about: Describes the user stories
 title: ''
 labels: ''
 assignees: ''
-
 ---
 
-**As a**
- **I need** 
- **So that**
+## User Story
 
- ### Details and Assumptions
- * 
+**As a** [type of user]  
+**I need** [some goal]  
+**So that** [some reason]
 
- ### Acceptance Criteria  
+### Details and Assumptions
+- [Add relevant details and assumptions]
 
- ```gherkin
- Given
- When
- Then
- ```
+### Acceptance Criteria
+
+Given [some initial context]  
+When [some action is performed]  
+Then [some expected result]
